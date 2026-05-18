@@ -2,7 +2,7 @@
   "name": "goit-advancedjs-hw-01",
   "private": true,
   "version": "1.0.0",
-  "author": "Andrii Toptun <topa1978@gmail.com>",
+  "author": "Yatsa-dev <ihor.yatsyshynn@gmail.com >",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -17,10 +17,9 @@
     "prettier": "^3.8.1",
     "simplelightbox": "^2.14.3",
     "vite-plugin-full-reload": "^1.2.0",
-    "vite-plugin-html-inject": "^1.1.2"  
+    "vite-plugin-html-inject": "^1.1.2"
   },
   "dependencies": {
     "modern-normalize": "^3.0.1"
-
   }
 }
